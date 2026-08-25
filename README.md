@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá! 👋 Eu sou Itallo
 
-<!--
-**ItalloLacerda/ItalloLacerda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou começando minha jornada na área de tecnologia.
 
-Here are some ideas to get you started:
+Atualmente, estou aprendendo os fundamentos de programação e desenvolvimento web. Ainda estou no início, mas tenho interesse em aprender, colocar meus conhecimentos em prática e evoluir com cada novo desafio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 O que estou estudando
+
+- Lógica de Programação
+- JavaScript
+- HTML
+- CSS
+- Git e GitHub
+
+## 🚀 Meus interesses
+
+Tenho interesse em desenvolvimento de software e desenvolvimento web. Quero conhecer diferentes áreas da tecnologia durante minha formação e descobrir em qual delas posso me desenvolver melhor.
+
+## 📂 Projetos
+
+Estou começando a construir meus primeiros projetos acadêmicos e pessoais. Conforme eu desenvolver novos projetos, vou adicioná-los aqui para registrar minha evolução e compartilhar o que estou aprendendo.
+
+## 🎯 Meu objetivo
+
+Meu objetivo é aprender cada vez mais, desenvolver experiência prática e construir meu espaço na área de tecnologia.
+
+> Um passo de cada vez, sempre aprendendo. 🚀
